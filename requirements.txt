@@ -1,6 +1,6 @@
 django>1.11.29,<2
 django-extensions==2.1.6
-docutils==0.14
+docutils==0.23.1
 easy-thumbnails==2.6
 ipython==7.16.3
 pip-chill==0.1.8
